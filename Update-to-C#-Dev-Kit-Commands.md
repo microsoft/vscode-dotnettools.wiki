@@ -6,4 +6,4 @@ We are excited to announce that all Dev Kit commands will now be prefaced with `
 - **Old Command Prefix:** `.NET`
 - **New Command Prefix:** `C#`
 
-Please update your workflows accordingly and refer to the updated documentation for more details.
+.NET Install Tool extension commands are not impacted by this change. Please update your workflows accordingly and refer to the updated documentation for more details.
