@@ -4,7 +4,7 @@ All C# Dev Kit commands and C# Extension commands will now be prefaced with `C#`
 
 ### Key Changes:
 - **Old Command Prefix for C# Dev Kit:** `.NET`
-- **Old Command Prefix for C# Extension** `CSharp`
+- **Old Command Prefix for C# Extension:** `CSharp`
 - **New Command Prefix for both:** `C#`
 
 Command names have not changed. For example, `.NET: New Project...` is now `C#: New Project...`
