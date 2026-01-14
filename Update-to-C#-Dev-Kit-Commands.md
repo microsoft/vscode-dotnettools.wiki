@@ -1,4 +1,4 @@
-## Announcement: Update to C# Dev Kit Commands
+## Announcement: Update to C# Dev Kit and C# Extension Commands
 
 All C# Dev Kit commands will now be prefaced with `C#` instead of `.NET`. This change aims to provide clearer context and better alignment with our product.
 
