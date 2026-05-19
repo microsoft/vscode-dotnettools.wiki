@@ -34,6 +34,3 @@ Alongside this consolidation, we’ve also simplified what it takes to start wor
 
     - If you often work with one solution in this scenario, you can set the dotnet.defaultSolution setting to the path of your preferred solution. Once configured, C# Dev Kit will automatically open that solution for you each time you open the workspace.
 
-## What we need from you -> feedback!
-
-We’re eager to roll this experience out to our stable build so we'd love your feedback in the [C# Dev Kit Repo](https://github.com/microsoft/vscode-dotnettools/issues) and letting us know if you are experiencing any bugs or are missing anything you'd like to see in the C# Project Details view!
